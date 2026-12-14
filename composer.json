@@ -1,0 +1,13 @@
+{
+  "name": "niamonika/perpustakaan",
+  "description": "Proyek perpustakaan PBO PHP - Nia Monika Putri (24.24.029898)",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  }
+}
